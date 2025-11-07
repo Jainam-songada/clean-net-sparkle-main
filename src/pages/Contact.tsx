@@ -36,8 +36,8 @@ const Contact = () => {
     {
       icon: Phone,
       title: "Phone",
-      detail: "+91 98765 43210",
-      link: "tel:+919876543210",
+      detail: "+91 93272 64950",
+      link: "tel:+919327264950",
     },
     {
       icon: Mail,
@@ -48,7 +48,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: "Location",
-      detail: "Mumbai, Maharashtra, India",
+      detail: "Harni, Vadodara, Gujarat, India",
       link: "#map",
     },
   ];
@@ -129,7 +129,7 @@ const Contact = () => {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+91 98765 43210"
+                      placeholder="+91 93272 64950"
                     />
                   </div>
                 </div>
@@ -180,7 +180,7 @@ const Contact = () => {
                   Get instant replies to your queries. Chat with us on WhatsApp now!
                 </p>
                 <a
-                  href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20book%20a%20cleaning%20service."
+                  href="https://wa.me/919327264950?text=Hi!%20I'd%20like%20to%20book%20a%20cleaning%20service."
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -199,7 +199,7 @@ const Contact = () => {
             <Card className="border-0 shadow-xl" id="map">
               <CardContent className="p-0">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.14571176347!2d72.71637393437498!3d19.08219783955952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.7664338800797!2d73.19397347521441!3d22.429420779694633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fc8abe9df0939%3A0x5d2d09eae4988699!2sHarni%2C%20Vadodara%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1699354776975!5m2!1sen!2sin"
                   width="100%"
                   height="400"
                   style={{ border: 0, borderRadius: "0.75rem" }}
